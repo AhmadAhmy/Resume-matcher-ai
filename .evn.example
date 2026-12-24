@@ -1,0 +1,4 @@
+# Placeholder config only - NEVER commit real API keys
+APP_ENV=development
+DATA_SEED=42
+OUTPUT_DIR=data/synthetic

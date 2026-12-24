@@ -1,0 +1,60 @@
+{"job_id": "JOB-001", "title": "Junior AI/ML Engineer", "required_skills": ["React", "Node.js", "PostgreSQL", "Git"], "preferred_skills": ["Docker", "AWS"], "created_at": "2026-04-13T04:21:03+00:00"}
+{"job_id": "JOB-002", "title": "Junior AI/ML Engineer", "required_skills": ["FastAPI", "TypeScript"], "preferred_skills": ["PostgreSQL"], "created_at": "2026-01-07T19:07:20+00:00"}
+{"job_id": "JOB-003", "title": "Associate Software Engineer", "required_skills": ["Docker", "FastAPI"], "preferred_skills": ["TensorFlow", "SQL"], "created_at": "2026-04-09T11:03:34+00:00"}
+{"job_id": "JOB-004", "title": "Frontend React Developer", "required_skills": ["Node.js", "AWS", "Python", "FastAPI"], "preferred_skills": ["TypeScript", "TensorFlow"], "created_at": "2026-03-28T23:59:33+00:00"}
+{"job_id": "JOB-005", "title": "Full Stack Software Engineer", "required_skills": ["SQL", "Git", "Docker"], "preferred_skills": ["React", "PostgreSQL"], "created_at": "2026-05-15T03:16:34+00:00"}
+{"job_id": "JOB-006", "title": "Backend Python Developer", "required_skills": ["Python", "Machine Learning", "TypeScript"], "preferred_skills": ["PostgreSQL"], "created_at": "2026-02-13T08:34:14+00:00"}
+{"job_id": "JOB-007", "title": "Data Scientist", "required_skills": ["FastAPI", "PostgreSQL", "Machine Learning", "Git"], "preferred_skills": ["Python"], "created_at": "2026-04-03T10:27:11+00:00"}
+{"job_id": "JOB-008", "title": "Full Stack Software Engineer", "required_skills": ["React", "SQL", "Python", "FastAPI"], "preferred_skills": ["TensorFlow", "Git"], "created_at": "2026-05-19T02:53:43+00:00"}
+{"job_id": "JOB-009", "title": "Machine Learning Intern", "required_skills": ["Machine Learning", "Docker", "TensorFlow"], "preferred_skills": ["FastAPI", "AWS"], "created_at": "2026-03-01T01:05:53+00:00"}
+{"job_id": "JOB-010", "title": "Frontend React Developer", "required_skills": ["Node.js", "Python", "Git", "Docker"], "preferred_skills": ["TensorFlow", "PostgreSQL", "SQL"], "created_at": "2026-01-22T08:48:13+00:00"}
+{"job_id": "JOB-011", "title": "Associate Software Engineer", "required_skills": ["Docker", "PostgreSQL"], "preferred_skills": ["TensorFlow", "Machine Learning", "AWS"], "created_at": "2026-05-08T18:44:20+00:00"}
+{"job_id": "JOB-012", "title": "Machine Learning Intern", "required_skills": ["React", "Git"], "preferred_skills": ["Python"], "created_at": "2026-04-27T21:21:28+00:00"}
+{"job_id": "JOB-013", "title": "Frontend React Developer", "required_skills": ["Docker", "AWS", "React", "Python"], "preferred_skills": ["TypeScript", "PostgreSQL", "SQL"], "created_at": "2026-03-23T15:39:26+00:00"}
+{"job_id": "JOB-014", "title": "Frontend React Developer", "required_skills": ["TypeScript", "Python", "SQL"], "preferred_skills": ["PostgreSQL", "Machine Learning", "Git"], "created_at": "2026-05-19T21:32:30+00:00"}
+{"job_id": "JOB-015", "title": "Data Scientist", "required_skills": ["Git", "AWS", "TensorFlow", "Docker"], "preferred_skills": ["PostgreSQL", "SQL", "Node.js"], "created_at": "2026-05-09T01:42:23+00:00"}
+{"job_id": "JOB-016", "title": "Full Stack Software Engineer", "required_skills": ["Node.js", "TensorFlow", "React"], "preferred_skills": ["Machine Learning", "PostgreSQL", "Git"], "created_at": "2026-03-07T13:09:38+00:00"}
+{"job_id": "JOB-017", "title": "Backend Python Developer", "required_skills": ["Docker", "FastAPI"], "preferred_skills": ["Machine Learning", "Git", "TensorFlow"], "created_at": "2026-03-14T13:09:56+00:00"}
+{"job_id": "JOB-018", "title": "Machine Learning Intern", "required_skills": ["PostgreSQL", "TensorFlow", "Node.js", "AWS"], "preferred_skills": ["React"], "created_at": "2026-04-03T01:42:11+00:00"}
+{"job_id": "JOB-019", "title": "Data Scientist", "required_skills": ["Node.js", "AWS", "Machine Learning", "Git"], "preferred_skills": ["SQL", "Python"], "created_at": "2026-01-30T15:40:42+00:00"}
+{"job_id": "JOB-020", "title": "Full Stack Software Engineer", "required_skills": ["Docker", "Machine Learning"], "preferred_skills": ["SQL", "React", "TensorFlow"], "created_at": "2026-05-20T08:15:24+00:00"}
+{"job_id": "JOB-021", "title": "Full Stack Software Engineer", "required_skills": ["TensorFlow", "Docker"], "preferred_skills": ["React", "Machine Learning", "Python"], "created_at": "2026-01-02T06:57:59+00:00"}
+{"job_id": "JOB-022", "title": "Associate Software Engineer", "required_skills": ["FastAPI", "React", "SQL"], "preferred_skills": ["AWS"], "created_at": "2026-01-18T11:18:08+00:00"}
+{"job_id": "JOB-023", "title": "Full Stack Software Engineer", "required_skills": ["Machine Learning", "AWS", "TypeScript", "SQL"], "preferred_skills": ["Git", "FastAPI"], "created_at": "2026-01-02T06:45:35+00:00"}
+{"job_id": "JOB-024", "title": "Junior AI/ML Engineer", "required_skills": ["FastAPI", "Docker", "Python", "AWS"], "preferred_skills": ["Machine Learning", "Node.js", "Git"], "created_at": "2026-01-02T04:13:06+00:00"}
+{"job_id": "JOB-025", "title": "Data Scientist", "required_skills": ["TypeScript", "Docker"], "preferred_skills": ["React", "Node.js"], "created_at": "2026-03-16T20:28:29+00:00"}
+{"job_id": "JOB-026", "title": "Machine Learning Intern", "required_skills": ["Node.js", "Python"], "preferred_skills": ["Machine Learning", "SQL"], "created_at": "2026-05-22T16:56:33+00:00"}
+{"job_id": "JOB-027", "title": "API & Cloud Engineer", "required_skills": ["AWS", "React", "Docker"], "preferred_skills": ["TensorFlow", "PostgreSQL"], "created_at": "2026-02-02T09:24:46+00:00"}
+{"job_id": "JOB-028", "title": "Frontend React Developer", "required_skills": ["FastAPI", "TypeScript"], "preferred_skills": ["React", "PostgreSQL", "Python"], "created_at": "2026-04-25T21:10:04+00:00"}
+{"job_id": "JOB-029", "title": "Full Stack Software Engineer", "required_skills": ["Docker", "AWS"], "preferred_skills": ["TensorFlow"], "created_at": "2026-05-05T17:06:45+00:00"}
+{"job_id": "JOB-030", "title": "Machine Learning Intern", "required_skills": ["SQL", "Python", "TypeScript", "AWS"], "preferred_skills": ["React", "Machine Learning", "Node.js"], "created_at": "2026-01-10T17:47:29+00:00"}
+{"job_id": "JOB-031", "title": "Backend Python Developer", "required_skills": ["TensorFlow", "Machine Learning", "Node.js"], "preferred_skills": ["Docker", "AWS", "Git"], "created_at": "2026-01-31T02:37:26+00:00"}
+{"job_id": "JOB-032", "title": "Data Scientist", "required_skills": ["AWS", "TypeScript", "Python", "PostgreSQL"], "preferred_skills": ["React", "TensorFlow"], "created_at": "2026-04-12T09:49:00+00:00"}
+{"job_id": "JOB-033", "title": "Machine Learning Intern", "required_skills": ["SQL", "React", "Machine Learning", "Node.js"], "preferred_skills": ["FastAPI", "PostgreSQL", "Python"], "created_at": "2026-01-22T00:13:29+00:00"}
+{"job_id": "JOB-034", "title": "Associate Software Engineer", "required_skills": ["SQL", "FastAPI"], "preferred_skills": ["AWS", "PostgreSQL"], "created_at": "2026-03-11T21:02:11+00:00"}
+{"job_id": "JOB-035", "title": "Frontend React Developer", "required_skills": ["React", "Python", "Git"], "preferred_skills": ["Docker", "AWS"], "created_at": "2026-03-06T13:43:28+00:00"}
+{"job_id": "JOB-036", "title": "Data Scientist", "required_skills": ["Python", "AWS"], "preferred_skills": ["React"], "created_at": "2026-04-22T20:44:44+00:00"}
+{"job_id": "JOB-037", "title": "Associate Software Engineer", "required_skills": ["Node.js", "Git"], "preferred_skills": ["React"], "created_at": "2026-02-20T01:32:37+00:00"}
+{"job_id": "JOB-038", "title": "Data Scientist", "required_skills": ["PostgreSQL", "TypeScript", "TensorFlow"], "preferred_skills": ["Node.js"], "created_at": "2026-02-04T07:10:09+00:00"}
+{"job_id": "JOB-039", "title": "Junior AI/ML Engineer", "required_skills": ["Docker", "AWS", "TypeScript"], "preferred_skills": ["Node.js", "SQL"], "created_at": "2026-01-10T06:51:31+00:00"}
+{"job_id": "JOB-040", "title": "Junior AI/ML Engineer", "required_skills": ["AWS", "TypeScript"], "preferred_skills": ["Docker"], "created_at": "2026-03-11T19:11:54+00:00"}
+{"job_id": "JOB-041", "title": "Associate Software Engineer", "required_skills": ["PostgreSQL", "Node.js", "Docker", "SQL"], "preferred_skills": ["React"], "created_at": "2026-03-20T04:45:30+00:00"}
+{"job_id": "JOB-042", "title": "Frontend React Developer", "required_skills": ["PostgreSQL", "Machine Learning", "TensorFlow"], "preferred_skills": ["React", "Node.js"], "created_at": "2026-01-27T02:32:55+00:00"}
+{"job_id": "JOB-043", "title": "Junior AI/ML Engineer", "required_skills": ["Node.js", "Machine Learning"], "preferred_skills": ["SQL", "TypeScript", "FastAPI"], "created_at": "2026-04-30T01:58:20+00:00"}
+{"job_id": "JOB-044", "title": "Frontend React Developer", "required_skills": ["SQL", "Python", "React"], "preferred_skills": ["AWS", "FastAPI"], "created_at": "2026-03-22T05:43:24+00:00"}
+{"job_id": "JOB-045", "title": "Associate Software Engineer", "required_skills": ["Node.js", "PostgreSQL"], "preferred_skills": ["TensorFlow", "Python", "Docker"], "created_at": "2026-05-11T10:42:03+00:00"}
+{"job_id": "JOB-046", "title": "API & Cloud Engineer", "required_skills": ["Git", "SQL", "Node.js", "Machine Learning"], "preferred_skills": ["PostgreSQL", "TypeScript", "FastAPI"], "created_at": "2026-05-10T06:06:56+00:00"}
+{"job_id": "JOB-047", "title": "Frontend React Developer", "required_skills": ["Git", "SQL"], "preferred_skills": ["Python"], "created_at": "2026-05-06T07:27:19+00:00"}
+{"job_id": "JOB-048", "title": "Full Stack Software Engineer", "required_skills": ["TensorFlow", "TypeScript", "React", "Node.js"], "preferred_skills": ["Git", "FastAPI"], "created_at": "2026-03-06T15:04:54+00:00"}
+{"job_id": "JOB-049", "title": "Machine Learning Intern", "required_skills": ["Git", "FastAPI"], "preferred_skills": ["TensorFlow", "TypeScript", "PostgreSQL"], "created_at": "2026-01-16T16:22:37+00:00"}
+{"job_id": "JOB-050", "title": "Associate Software Engineer", "required_skills": ["SQL", "TensorFlow", "Node.js"], "preferred_skills": ["AWS", "Machine Learning"], "created_at": "2026-01-24T10:12:50+00:00"}
+{"job_id": "JOB-051", "title": "Associate Software Engineer", "required_skills": ["AWS", "Python", "Node.js", "Machine Learning"], "preferred_skills": ["React", "TensorFlow"], "created_at": "2026-04-17T23:59:09+00:00"}
+{"job_id": "JOB-052", "title": "Junior AI/ML Engineer", "required_skills": ["SQL", "TypeScript"], "preferred_skills": ["PostgreSQL", "Git", "FastAPI"], "created_at": "2026-05-08T11:38:18+00:00"}
+{"job_id": "JOB-053", "title": "Associate Software Engineer", "required_skills": ["Docker", "Python", "FastAPI"], "preferred_skills": ["Git", "AWS"], "created_at": "2026-05-20T12:52:07+00:00"}
+{"job_id": "JOB-054", "title": "API & Cloud Engineer", "required_skills": ["TensorFlow", "Node.js", "AWS", "FastAPI"], "preferred_skills": ["Git"], "created_at": "2026-03-11T08:04:03+00:00"}
+{"job_id": "JOB-055", "title": "Machine Learning Intern", "required_skills": ["Git", "Docker", "Node.js", "Python"], "preferred_skills": ["TypeScript"], "created_at": "2026-01-28T15:32:26+00:00"}
+{"job_id": "JOB-056", "title": "Frontend React Developer", "required_skills": ["PostgreSQL", "SQL"], "preferred_skills": ["FastAPI"], "created_at": "2026-01-24T19:42:58+00:00"}
+{"job_id": "JOB-057", "title": "Frontend React Developer", "required_skills": ["TensorFlow", "FastAPI"], "preferred_skills": ["Machine Learning", "Node.js", "Git"], "created_at": "2026-01-10T09:42:26+00:00"}
+{"job_id": "JOB-058", "title": "Backend Python Developer", "required_skills": ["TensorFlow", "AWS", "SQL"], "preferred_skills": ["React", "Git", "Python"], "created_at": "2026-04-14T08:40:37+00:00"}
+{"job_id": "JOB-059", "title": "Junior AI/ML Engineer", "required_skills": ["Machine Learning", "SQL", "TensorFlow", "Git"], "preferred_skills": ["React"], "created_at": "2026-05-23T05:21:06+00:00"}
+{"job_id": "JOB-060", "title": "Full Stack Software Engineer", "required_skills": ["Machine Learning", "AWS"], "preferred_skills": ["TypeScript", "Docker", "TensorFlow"], "created_at": "2026-03-23T16:07:08+00:00"}
